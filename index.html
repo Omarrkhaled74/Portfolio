@@ -219,7 +219,7 @@ section { padding-block: 56px; border-top: 1px solid var(--line); }
     <div>
       <div class="eyebrow"><span class="dot"></span>Available for backend roles</div>
       <h1>Backend developer building <span>Node.js</span> APIs.</h1>
-      <p class="lead">I build secure REST and GraphQL services with Express and MongoDB: JWT authentication with refresh tokens, Joi validation, real-time features over WebSockets, and scheduled jobs. I also train and lead teams, so I write code other people can read and maintain.</p>
+      <p class="lead">I build secure REST and GraphQL services with Express and MongoDB: JWT authentication with refresh tokens, Joi validation, and real-time features over WebSockets. I also train and lead teams, so I write code other people can read and maintain.</p>
       <div class="cta">
         <a class="btn primary" href="#projects">See my projects</a>
         <a class="btn ghost" href="https://github.com/Omarrkhaled74" target="_blank" rel="noopener">GitHub</a>
@@ -260,7 +260,7 @@ section { padding-block: 56px; border-top: 1px solid var(--line); }
     </div>
     <p class="empty" id="skillEmpty" hidden>No skill matches that. Try "node" or "api".</p>
     <div class="skill-row"><h3>Runtime and frameworks</h3><div class="chips"><span class="chip core">Node.js</span><span class="chip core">Express.js</span><span class="chip core">NestJS</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span></div></div>
-    <div class="skill-row"><h3>APIs and real time</h3><div class="chips"><span class="chip core">RESTful APIs</span><span class="chip core">GraphQL</span><span class="chip core">Socket.io</span><span class="chip">WebSockets</span><span class="chip">CRON jobs</span><span class="chip">Multer</span></div></div>
+    <div class="skill-row"><h3>APIs and real time</h3><div class="chips"><span class="chip core">RESTful APIs</span><span class="chip core">GraphQL</span><span class="chip core">Socket.io</span><span class="chip">WebSockets</span><span class="chip">Multer</span></div></div>
     <div class="skill-row"><h3>Databases</h3><div class="chips"><span class="chip core">MongoDB</span><span class="chip core">Mongoose</span><span class="chip">SQL</span><span class="chip">NoSQL</span><span class="chip">Sequelize.js</span></div></div>
     <div class="skill-row"><h3>Security and validation</h3><div class="chips"><span class="chip core">JWT</span><span class="chip">Refresh tokens</span><span class="chip">Joi</span><span class="chip">Helmet</span><span class="chip">CORS</span><span class="chip">Rate limiting</span></div></div>
     <div class="skill-row"><h3>Tools and DevOps</h3><div class="chips"><span class="chip">Git and GitHub</span><span class="chip">Docker</span><span class="chip">OOP</span><span class="chip">Python</span></div></div>
@@ -274,39 +274,43 @@ section { padding-block: 56px; border-top: 1px solid var(--line); }
       <article class="card">
         <span class="tag">Backend · Anonymous messaging</span>
         <h3>Saraha</h3>
-        <p>The backend of an anonymous messaging platform, built with Node.js, Express.js and Mongoose for efficient data operations.</p>
+        <p>The backend of an anonymous messaging platform: 16 REST endpoints and 2 Mongoose models, built with Node.js and Express.js.</p>
         <ul>
-          <li>Request validation and error handling with Joi</li>
-          <li>Authentication and authorization for secure access</li>
-          <li>Email updates, password recovery, and account freeze and unfreeze</li>
-          <li>Send and delete messages, and share a public profile link</li>
-          <li>Email notifications with Nodemailer</li>
+          <li>JWT authentication and role-based authorization, with email confirmation and activation links</li>
+          <li>OTP-based password reset, email change with verification, and account freeze and unfreeze</li>
+          <li>Send and delete anonymous messages, and share a public profile link</li>
+          <li>Email notifications with Nodemailer, bcrypt hashing and crypto-js encryption</li>
+          <li>Request validation with Joi and a global error handler</li>
         </ul>
-        <div class="chips"><span class="chip mono">Node.js</span><span class="chip mono">Express</span><span class="chip mono">Mongoose</span><span class="chip mono">Joi</span><span class="chip mono">Nodemailer</span></div>
+        <div class="chips"><span class="chip mono">Node.js</span><span class="chip mono">Express</span><span class="chip mono">Mongoose</span><span class="chip mono">JWT</span><span class="chip mono">Joi</span><span class="chip mono">Nodemailer</span></div>
+        <p class="more"><a href="https://github.com/Omarrkhaled74/SarahaApp" target="_blank" rel="noopener">View code on GitHub →</a></p>
       </article>
       <article class="card">
-        <span class="tag">Real time · Social media</span>
-        <h3>Social App Chat</h3>
-        <p>A real-time chat feature added to a social media app, built for fast messaging with instant updates between users.</p>
+        <span class="tag">Backend · Social media</span>
+        <h3>Social App</h3>
+        <p>The backend of a social media app: 41 REST endpoints, 3 Mongoose models and a GraphQL endpoint for post likes.</p>
         <ul>
-          <li>Live connections between users with Socket.io</li>
-          <li>Connection management tuned for quick responses without overloading the server</li>
-          <li>Fully integrated into the existing app</li>
+          <li>JWT access and refresh tokens, Google login, email OTP confirmation and two-step verification</li>
+          <li>Posts with Cloudinary image uploads, comments with replies, likes and friends</li>
+          <li>Posts visible to all friends or specific friends, plus archive and soft delete</li>
+          <li>Helmet, CORS and rate limiting (100 requests per 5 minutes on auth routes), with Joi validation</li>
         </ul>
-        <div class="chips"><span class="chip mono">Node.js</span><span class="chip mono">Socket.io</span><span class="chip mono">WebSockets</span></div>
+        <div class="chips"><span class="chip mono">Node.js</span><span class="chip mono">Express</span><span class="chip mono">MongoDB</span><span class="chip mono">GraphQL</span><span class="chip mono">JWT</span><span class="chip mono">Helmet</span></div>
+        <p class="more"><a href="https://github.com/Omarrkhaled74/SocialApp" target="_blank" rel="noopener">View code on GitHub →</a></p>
       </article>
       <article class="card wide">
         <span class="tag">Backend · Job platform</span>
         <h3>Job App</h3>
-        <p>The backend of a job platform where companies post openings and job seekers find and apply to them.</p>
+        <p>The backend of a job platform where companies post openings and job seekers find and apply to them: 40 REST endpoints and 5 Mongoose models.</p>
         <ul>
-          <li>Accounts for job seekers and companies, secured with JWT and refresh tokens</li>
-          <li>Role-based access, so only companies can manage their own listings</li>
-          <li>Companies post, edit and close job openings</li>
-          <li>Job seekers browse openings and apply</li>
-          <li>Request validation and error handling with Joi</li>
+          <li>JWT authentication with role-based access (including an admin dashboard), email confirmation and two-step verification</li>
+          <li>Companies post, edit and close openings and review applications</li>
+          <li>Job seekers browse openings, get matching jobs and apply with a PDF CV uploaded through Multer</li>
+          <li>Real-time chat rooms with Socket.io (join, leave and send message) behind socket authentication</li>
+          <li>Request validation with Joi and centralized error handling</li>
         </ul>
-        <div class="chips"><span class="chip mono">Node.js</span><span class="chip mono">Express</span><span class="chip mono">MongoDB</span><span class="chip mono">Mongoose</span><span class="chip mono">JWT</span><span class="chip mono">Joi</span></div>
+        <div class="chips"><span class="chip mono">Node.js</span><span class="chip mono">Express</span><span class="chip mono">MongoDB</span><span class="chip mono">Mongoose</span><span class="chip mono">JWT</span><span class="chip mono">Socket.io</span><span class="chip mono">Multer</span><span class="chip mono">Joi</span></div>
+        <p class="more"><a href="https://github.com/Omarrkhaled74/JobApp" target="_blank" rel="noopener">View code on GitHub →</a></p>
       </article>
     </div>
     <p class="more"><a href="https://github.com/Omarrkhaled74" target="_blank" rel="noopener">See more on GitHub →</a></p>
@@ -320,10 +324,10 @@ section { padding-block: 56px; border-top: 1px solid var(--line); }
         <h3>Micro Engineering Tech Inc</h3>
         <div class="org">Four roles, ending as Training Supervisor</div>
         <div class="roles">
-          <div class="role"><span class="d">Jan 2025 – Oct 2025</span><b>Training and Quality Specialist Supervisor</b><p>Oversaw the full training process, developed tailored materials, and raised team efficiency through planning and data-driven decisions.</p></div>
+          <div class="role"><span class="d">Jan 2025 – Oct 2025</span><b>Training &amp; Quality Supervisor</b><p>Led the training and quality team for a data annotation operation, onboarding about 15 new annotators a day. Cut onboarding time from 1 to 2 weeks to 3 to 5 days, raised team quality scores from 60 to 75% up to 85 to 95%, and cut task completion time from about a day to a quarter to half a day, which helped keep the client sending work.</p></div>
           <div class="role"><span class="d">Aug 2024 – Dec 2024</span><b>Quality Training and Dashboard (QTD) Member</b><p>Built and improved training materials, analyzed tasks through dashboards for quality assurance, and joined client meetings.</p></div>
-          <div class="role"><span class="d">Jul 2024 – Aug 2024</span><b>Quality Assurance Specialist</b><p>Kept annotated data consistent and accurate while meeting deadlines under pressure.</p></div>
-          <div class="role"><span class="d">Feb 2024 – Jun 2024</span><b>Data Annotator</b><p>Image and 3D point cloud annotation, including LiDAR box labeling, segmentation and classification.</p></div>
+          <div class="role"><span class="d">Jun 2024 – Jul 2024</span><b>Quality Assurance Specialist</b><p>Kept annotated data consistent and accurate while meeting deadlines under pressure.</p></div>
+          <div class="role"><span class="d">Feb 2024 – May 2024</span><b>Data Annotator</b><p>Image and 3D point cloud annotation, including LiDAR box labeling, segmentation and classification.</p></div>
         </div>
       </div>
     </div>
@@ -332,7 +336,7 @@ section { padding-block: 56px; border-top: 1px solid var(--line); }
       <div>
         <h3>IT Trainee</h3>
         <div class="org">Sunrise Arabian Beach Resort</div>
-        <p>Worked in the IT team on technical support and troubleshooting, helping keep systems running under pressure.</p>
+        <p>Worked in the IT team on technical support and troubleshooting, including connecting and mirroring multiple Android devices over Wi-Fi with ADB and scrcpy.</p>
       </div>
     </div>
     <div class="job">
@@ -417,7 +421,7 @@ section { padding-block: 56px; border-top: 1px solid var(--line); }
   var DATA = {
     profile: { path: '/api/developers/omar', body: { name: 'Omar Khaled', role: 'Backend Developer', runtime: 'Node.js', apis: ['REST', 'GraphQL'], database: ['MongoDB', 'SQL'], auth: ['JWT', 'refresh tokens'], realtime: 'Socket.io', security: ['Helmet', 'CORS', 'rate limiting'], location: 'Cairo, Egypt', openToWork: true } },
     skills: { path: '/api/developers/omar/skills', body: { languages: ['JavaScript', 'TypeScript', 'Python'], backend: ['Node.js', 'Express.js', 'NestJS'], apis: ['REST', 'GraphQL', 'Socket.io'], data: ['MongoDB', 'Mongoose', 'SQL', 'Sequelize.js'], tools: ['Git', 'GitHub', 'Docker'] } },
-    projects: { path: '/api/developers/omar/projects', body: [{ name: 'Saraha', kind: 'anonymous messaging API' }, { name: 'Social App Chat', kind: 'real-time chat' }, { name: 'Job App', kind: 'job platform API' }] },
+    projects: { path: '/api/developers/omar/projects', body: [{ name: 'Saraha', kind: 'anonymous messaging API' }, { name: 'Social App', kind: 'social media API' }, { name: 'Job App', kind: 'job platform API with real-time chat' }] },
     experience: { path: '/api/developers/omar/experience', body: [{ role: 'Training Supervisor', company: 'Micro Engineering Tech Inc', from: '2025-01' }, { role: 'Data Annotator', company: 'Micro Engineering Tech Inc', from: '2024-02' }, { role: 'IT Trainee', company: 'Sunrise Arabian Beach Resort', from: '2023-07' }] },
     contact: { path: '/api/developers/omar/contact', body: { email: 'omarkhaledgadallah74@gmail.com', github: 'Omarrkhaled74', linkedin: 'omarKhaled2003', location: 'Cairo, Egypt' } }
   };
